@@ -2,7 +2,7 @@ package Q22Employee;
 
 public class PartTimeEmployee implements Payroll{
     public double calculateSalary() {
-        return 15000;
+        return 1500;
     }
 
     public double calculateTax() {

@@ -2,7 +2,7 @@ package Q22Employee;
 
 public class ContractEmployee implements Payroll{
     public double calculateSalary() {
-        return 30000;
+        return 3000;
     }
 
     public double calculateTax() {

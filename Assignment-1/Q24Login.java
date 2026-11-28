@@ -27,6 +27,6 @@ public class Q24Login {
             System.out.println(e.getMessage());
         }
 
-        sc.close();
+        
     }
 }
